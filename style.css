@@ -1,0 +1,164 @@
+*{
+
+    margin: 0px;
+    min-height: 0px;
+    box-sizing: border-box;
+    box-decoration-break: clone;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-size: large;
+}
+
+.container {
+    min-height: 93vh;
+    background: linear-gradient(185deg, #5fe33b, #56044b);
+    padding: 10px;
+    align-content: center;
+}
+
+.container h2 {
+    text-decoration: double;
+    text-decoration: underline;
+    
+    text-align: center;
+    font-size: 50px;
+    font-style: normal;
+    border: #3b3ee3;
+    border-radius: 40px;
+}
+
+.container p {
+    text-align: center;
+    font-size: 40px;
+    
+    text-autospace: 20px;
+    font-style: normal;
+}
+
+.todo-app img{
+    image-rendering: pixelated;
+    width: 200px;
+    margin-left: 75px;
+    border: #56044b;
+    border-radius: 100px;
+}
+
+.todo-app {
+    max-width: 500px;
+    margin: auto;
+    background-color: rgb(213, 213, 197);
+    padding: 40px 70px 100px ;
+    border-radius: 10px;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.todo-app h3{
+    color: black;
+    font-size: 40px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 05px;
+
+
+}
+
+.todo-app {
+    box-shadow: 1px 2px 2px 4px black;
+    border-radius: 60px;
+    align-content: center;
+}
+
+.row{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(233, 235, 227);
+    border-radius: 35px;
+    padding-left: 10px;
+    margin-bottom: 25px;
+
+}
+
+input{
+    flex : 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 20px;
+    font-weight: 10px;
+
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-right: 10px;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #0a9c11;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+.container p {
+    color: aliceblue;
+    font-style: italic;
+}
+
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 9px 12px 9px;
+    padding-left: 23px;
+    user-select: none;
+    position: relative;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    left : 1px;
+    top : 12px;
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background-image: url('Images/Check-box.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+ul li.checked {
+    color: brown;
+    text-decoration: line-through;
+}
+
+
+ul li.checked::before {
+    color: aqua;
+    background-image: url('Images/Check-box.jpg');
+}
+
+ul li .delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 26px;
+    line-height: 1;
+    color: #9a0d0d;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul li .delete-btn:hover {
+    color: red;
+}
